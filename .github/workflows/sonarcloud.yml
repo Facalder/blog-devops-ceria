@@ -59,7 +59,7 @@ jobs:
         run: vendor/bin/pest --coverage --coverage-clover=coverage.xml --log-junit=test-report.xml
 
       - name: SonarCloud Code & Security Scan
-        uses: sonarsource/sonarqube-scan-action@v8
+        uses: sonarsource/sonarqube-scan-action@v9
         continue-on-error: true
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
